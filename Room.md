@@ -1,0 +1,1 @@
+Las habitaciones son... bla bla bla bla.
